@@ -1,0 +1,20 @@
+meta {
+  name: Multiplicar
+  type: http
+  seq: 4
+}
+
+get {
+  url: http://localhost:5025/api/matematicas/tabla/10?hasta=5
+  body: json
+  auth: inherit
+}
+
+params:query {
+  hasta: 5
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

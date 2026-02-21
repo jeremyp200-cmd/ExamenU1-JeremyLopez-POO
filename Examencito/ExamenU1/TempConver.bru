@@ -1,0 +1,22 @@
+meta {
+  name: TempConver
+  type: http
+  seq: 5
+}
+
+get {
+  url: http://localhost:5025/api/conversiones/temperatura?valor=25&de=C&a=F
+  body: json
+  auth: inherit
+}
+
+params:query {
+  valor: 25
+  de: C
+  a: F
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
